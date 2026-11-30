@@ -1,10 +1,12 @@
 import sys
 import sklearn
-import numpy
+import numpy as np
 import scipy
 import joblib
-import pandas
+import pandas as pd
 import streamlit as st
+
+import os
 
 
 print("Python:", sys.version)
