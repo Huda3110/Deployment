@@ -19,7 +19,7 @@ print("Scikit-learn:", sklearn.__version__)
 print("NumPy:", numpy.__version__)
 print("SciPy:", scipy.__version__)
 print("Joblib:", joblib.__version__)
-print("Pandas:", pandas.__version__)
+print("Pandas:", pd.__version__)
 
 
 st.set_page_config(
