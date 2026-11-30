@@ -1,9 +1,8 @@
-import sys
-import sklearn
-import numpy
-import scipy
+import streamlit as st
+import pandas as pd
+import numpy as np
 import joblib
-import pandas
+import os
 
 print("Python:", sys.version)
 print("Scikit-learn:", sklearn.__version__)
@@ -17,7 +16,7 @@ print("Pandas:", pandas.__version__)
 # =========================================
 
 st.set_page_config(
-    page_title="PERM Analytics | Employment Segmentation",
+    page_title="PERM Employment Analytics",
     page_icon="📊",
     layout="wide"
 )
