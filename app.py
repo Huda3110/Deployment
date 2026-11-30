@@ -1,8 +1,9 @@
-import streamlit as st
-import pandas as pd
-import numpy as np
+import sys
+import sklearn
+import numpy
+import scipy
 import joblib
-import os
+import pandas
 
 print("Python:", sys.version)
 print("Scikit-learn:", sklearn.__version__)
