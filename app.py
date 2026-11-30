@@ -7,7 +7,12 @@ import pandas as pd
 import streamlit as st
 
 import os
-
+import sys
+import sklearn
+import numpy
+import scipy
+import joblib
+import pandas as pd
 
 print("Python:", sys.version)
 print("Scikit-learn:", sklearn.__version__)
@@ -15,6 +20,7 @@ print("NumPy:", numpy.__version__)
 print("SciPy:", scipy.__version__)
 print("Joblib:", joblib.__version__)
 print("Pandas:", pandas.__version__)
+
 
 st.set_page_config(
     page_title="PERM Employment Analytics",
