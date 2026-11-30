@@ -1,10 +1,5 @@
-import sys
 import sklearn
-import numpy
-import scipy
 import joblib
-import pandas
-import streamlit as st
 import os
 import sys
 import joblib
