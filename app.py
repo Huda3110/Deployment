@@ -91,6 +91,6 @@ cluster_profiles = {
             "Primarily associated with Bachelor's-level requirements "
             "and professional technology occupations."
         )
-    },
+    }},
     1: {
         "name": "Lower-Wage and Diverse Occupational Roles",}
