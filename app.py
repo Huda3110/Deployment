@@ -93,4 +93,4 @@ cluster_profiles = {
         )
     },
     1: {
-        "name": "Lower-Wage and Diverse Occupational Roles",
+        "name": "Lower-Wage and Diverse Occupational Roles",}
