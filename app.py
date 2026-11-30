@@ -4,6 +4,7 @@ import numpy
 import scipy
 import joblib
 import pandas
+import streamlit as st
 
 print("Python:", sys.version)
 print("Scikit-learn:", sklearn.__version__)
