@@ -113,7 +113,18 @@ st.markdown(
         background: #14263D;
         border-right: 1px solid rgba(255,255,255,.08);
     }
+    /* Keep ordinary sidebar text light, but do not force alert text to white. */
     section[data-testid="stSidebar"] * { color: #EAF1F7; }
+    section[data-testid="stSidebar"] div[data-testid="stAlert"],
+    section[data-testid="stSidebar"] div[data-testid="stAlert"] *,
+    section[data-testid="stSidebar"] [data-testid="stNotification"],
+    section[data-testid="stSidebar"] [data-testid="stNotification"] * {
+        color: #14532D !important;
+    }
+    section[data-testid="stSidebar"] div[data-testid="stAlert"] {
+        background: #EAF7EF !important;
+        border: 1px solid #B9E4C8 !important;
+    }
     section[data-testid="stSidebar"] [data-testid="stRadio"] label {
         border-radius: 10px;
         padding: .38rem .55rem;
@@ -228,6 +239,10 @@ st.markdown(
         border:1px solid var(--line); border-radius:13px; overflow:hidden;
     }
     div[data-testid="stAlert"] { border-radius:13px; }
+    section[data-testid="stSidebar"] div[data-testid="stAlert"] p,
+    section[data-testid="stSidebar"] div[data-testid="stAlert"] span {
+        color: #14532D !important;
+    }
     div[data-testid="stTabs"] button { font-weight:700; }
     hr { border-color:#E5EBF2; }
     footer { visibility:hidden; }
