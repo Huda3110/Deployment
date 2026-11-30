@@ -93,4 +93,4 @@ CLUSTERS = {
         "name": "Bachelor's-Level Professional Roles", "records": 123833, "share": 23.13,
         "mean_wage": 89597.49, "median_wage": 88691, "mean_days": 277.61, "median_days": 170,
         "education": "Bachelor's (86.63%)",
-        "occupation": "Software Developers, Applications (36.24%); Computer Systems Analysts (15.03%)",}
+        "occupation": "Software Developers, Applications (36.24%); Computer Systems Analysts (15.03%)",}}
